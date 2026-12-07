@@ -1,0 +1,446 @@
+
+/* =========================
+   RESET
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    color: #1e293b;
+    background: #f8fafc;
+    line-height: 1.6;
+}
+
+.container {
+    width: 90%;
+    max-width: 1150px;
+    margin: auto;
+}
+
+/* =========================
+   NAVBAR
+========================= */
+
+.navbar {
+    background: #650000;
+    color: white;
+    padding: 18px 0;
+}
+
+.nav-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 24px;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.brand-logo {
+    width: 45px;
+    height: 45px;
+    object-fit: contain;
+    background: transparent;
+    padding: 0;
+    border-radius: 0;
+    display: block;
+    flex-shrink: 0;
+}
+
+nav {
+    display: flex;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+nav a {
+    color: #ffe0e0;
+    text-decoration: none;
+    font-weight: 600;
+    transition: color 0.2s;
+}
+
+nav a:hover {
+    color: white;
+}
+
+/* =========================
+   HERO
+   MERAH FULL + FOTO + GRADASI
+========================= */
+
+.hero {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+
+    min-height: 480px;
+    display: flex;
+    align-items: center;
+    padding: 80px 0;
+
+    color: white;
+
+    background-color: #a00000;
+
+    background-image:
+        linear-gradient(
+            110deg,
+            rgba(100, 0, 0, 0.98) 0%,
+            rgba(160, 0, 0, 0.92) 30%,
+            rgba(200, 0, 0, 0.78) 60%,
+            rgba(220, 0, 0, 0.58) 100%
+        ),
+        url("../images/ssihero.png");
+
+    background-size: cover;
+    background-position: center center;
+    background-repeat: no-repeat;
+}
+
+.hero .container {
+    position: relative;
+    z-index: 1;
+}
+
+.hero h1 {
+    max-width: 750px;
+    font-size: 42px;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    max-width: 650px;
+    color: #ffe0e0;
+    margin-bottom: 28px;
+}
+
+/* =========================
+   BUTTON
+========================= */
+
+.btn {
+    display: inline-block;
+    background: white;
+    color: #a00000;
+    padding: 12px 22px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: background 0.2s, transform 0.2s;
+}
+
+.btn:hover {
+    background: #ffe0e0;
+    transform: translateY(-2px);
+}
+
+/* =========================
+   SECTION
+========================= */
+
+.section {
+    padding: 60px 0;
+}
+
+.section-title {
+    font-size: 30px;
+    color: #650000;
+    margin-bottom: 12px;
+}
+
+.section-desc {
+    color: #64748b;
+    margin-bottom: 28px;
+}
+
+/* =========================
+   GRID LAYANAN
+========================= */
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 24px;
+}
+
+/* =========================
+   CARD
+========================= */
+
+.card {
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 5px 18px rgba(15, 23, 42, 0.08);
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 25px rgba(15, 23, 42, 0.12);
+}
+
+.card img {
+    display: block;
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+}
+
+.card-body {
+    padding: 22px;
+}
+
+.card h3 {
+    color: #650000;
+    margin-bottom: 10px;
+}
+
+.card p {
+    color: #64748b;
+    margin-bottom: 12px;
+}
+
+/* =========================
+   BADGE
+========================= */
+
+.badge {
+    display: inline-block;
+    background: #fee2e2;
+    color: #991b1b;
+    padding: 4px 10px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+/* =========================
+   KOTAK INFORMASI
+========================= */
+
+.info-box {
+    background: white;
+    border-radius: 12px;
+    padding: 28px;
+    box-shadow: 0 5px 18px rgba(15, 23, 42, 0.06);
+    margin-bottom: 20px;
+}
+
+.info-box h2,
+.info-box h3 {
+    color: #650000;
+    margin-bottom: 12px;
+}
+
+.info-box p {
+    color: #64748b;
+    margin-bottom: 12px;
+}
+
+/* =========================
+   FOOTER
+========================= */
+
+.footer {
+    background: #3f0000;
+    color: #ffe0e0;
+    padding: 24px 0;
+    text-align: center;
+    margin-top: 40px;
+}
+
+/* =========================
+   RESPONSIVE TABLET
+========================= */
+
+@media (max-width: 768px) {
+    .nav-content {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    nav {
+        gap: 16px;
+    }
+
+    .hero {
+        min-height: 420px;
+        padding: 60px 0;
+        background-position: center center;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    .grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* =========================
+   RESPONSIVE HP
+========================= */
+
+@media (max-width: 480px) {
+    .container {
+        width: 92%;
+    }
+
+    .hero {
+        min-height: 380px;
+        padding: 45px 0;
+    }
+
+    .hero h1 {
+        font-size: 28px;
+    }
+
+    .hero p {
+        font-size: 15px;
+    }
+
+    .section {
+        padding: 40px 0;
+    }
+
+    .section-title {
+        font-size: 26px;
+    }
+
+    .card-body {
+        padding: 18px;
+    }
+
+    .info-box {
+        padding: 20px;
+    }
+}
+
+/* =========================
+   TAMBAHAN BACKEND
+========================= */
+
+nav a.nav-admin {
+    background: rgba(255, 255, 255, 0.15);
+    padding: 2px 12px;
+    border-radius: 20px;
+}
+
+.hero-small {
+    min-height: 260px;
+    padding: 50px 0;
+}
+
+.hero-small p {
+    margin-bottom: 0;
+}
+
+.btn-red {
+    background: #a00000;
+    color: white;
+}
+
+.btn-red:hover {
+    background: #650000;
+}
+
+.section-alt {
+    background: #fff;
+}
+
+.link-more {
+    color: #a00000;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.link-more:hover {
+    text-decoration: underline;
+}
+
+.article {
+    max-width: 850px;
+    margin: auto;
+}
+
+.article-img {
+    width: 100%;
+    max-height: 420px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+.article .lead {
+    font-size: 17px;
+    font-weight: bold;
+    color: #475569;
+}
+
+.article-body {
+    color: #334155;
+    line-height: 1.8;
+}
+
+.pager {
+    display: flex;
+    gap: 6px;
+    justify-content: center;
+    margin-top: 30px;
+    flex-wrap: wrap;
+}
+
+.pager a,
+.pager span {
+    padding: 6px 12px;
+    border-radius: 6px;
+    border: 1px solid #e2e8f0;
+    background: #fff;
+    color: #650000;
+    text-decoration: none;
+}
+
+.pager .active {
+    background: #a00000;
+    color: #fff;
+    border-color: #a00000;
+}
+
+.pager .disabled {
+    color: #cbd5e1;
+}
+
+/* Kartu layanan bisa diklik */
+.card-link {
+    color: inherit;
+    text-decoration: none;
+}
+
+.card-link:hover {
+    color: #a00000;
+}
+
+.card > a img {
+    display: block;
+}
+
+.article h3 {
+    color: #650000;
+    margin-top: 18px;
+}
